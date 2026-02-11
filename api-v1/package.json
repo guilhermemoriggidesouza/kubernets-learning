@@ -1,0 +1,17 @@
+{
+  "scripts": {
+    "consumer": "node ./queue/consumer.js",
+    "api": "node ./api/index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "response-time": "^2.3.4",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
