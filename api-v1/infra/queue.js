@@ -18,7 +18,7 @@ export async function startConsumer(queue, callback) {
 }
 
 export async function connectRabbit() {
-    const conn = await amqp.connect("amqp://localhost");
+    const conn = await amqp.connect("amqp://rabbitmq");
     channel = await conn.createChannel();
     return channel;
 }
